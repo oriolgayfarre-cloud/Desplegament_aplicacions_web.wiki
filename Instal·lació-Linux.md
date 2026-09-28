@@ -1,4 +1,4 @@
-| Especificacions | maquina virtual vull que es digui |
+| Especificacions | maquina virtual |
 | :--- | :--- |
 | **Procesadors** | 2 |
 | **RAM** | 4 |
