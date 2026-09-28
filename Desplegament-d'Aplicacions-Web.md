@@ -1,0 +1,2 @@
+# Inici
+## Oriol Gay Farré
