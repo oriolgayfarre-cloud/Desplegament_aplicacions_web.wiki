@@ -1,3 +1,4 @@
+##Especificacions  maquina virtual
 |Especificacions | maquina virtual|
 | :--- | :--- |
 | **Procesadors** | 2 |
