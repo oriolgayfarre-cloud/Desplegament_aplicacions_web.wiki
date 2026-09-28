@@ -1,6 +1,6 @@
 ## Especificacions maquina virtual
 
-| Especificacions | maquina virtual |
+| Component | Quantitat |
 | :--- | :--- |
 | **Procesadors** | 2 |
 | **RAM** | 4 |
