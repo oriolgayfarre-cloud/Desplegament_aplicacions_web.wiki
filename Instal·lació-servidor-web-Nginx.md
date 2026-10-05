@@ -6,7 +6,7 @@
 
 * Aquí és on crearem l'arxiu **docker-compose.yml** amb la comanda **`sudo nano docker-compose.yml`** i ho configurarem igual que aquesta imatge
 
-<img width="351" height="219" alt="image" src="https://github.com" />
+<img width="351" height="219" alt="image" src="https://github.com/user-attachments/assets/0acf06db-2c2b-4320-9b36-1d1cd7ac79b9" />
 
 
 * Quan ja ho tinguem tot configurat i guardat, farem ús de  **`docker compose up -d`**, això farà que es cridin i s'inicin tots els contenidors, el que vol dir que el **servidor posa en marxa els seus serveis**.
