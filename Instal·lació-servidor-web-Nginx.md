@@ -9,6 +9,6 @@
 <img width="351" height="219" alt="image" src="https://github.com" />
 
 
-* Quan ja ho tinguem tot configurat i guardat, farem ús de  **`docker compose up -d`**, això farà que es cridin i s'iniciïn tots els contenidors, el que vol dir que el **servidor posa en marxa els seus serveis**.
+* Quan ja ho tinguem tot configurat i guardat, farem ús de  **`docker compose up -d`**, això farà que es cridin i s'inicin tots els contenidors, el que vol dir que el **servidor posa en marxa els seus serveis**.
 
 * Per acabar ja amb tot el procés, donarem permisos a la carpeta html amb **`sudo chown -R oriol:oriol html `**
