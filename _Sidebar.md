@@ -5,7 +5,7 @@
 
 
 📄 **RA2 - Documents**
-* 🐧 [Pt4 - Instal·lar servidor web NginxTasca](Pt4 - Instal·lar servidor web NginxTasca)
+* 🐧 [Instal·lació servidor web Nginx](Instal·lació-Linux)
 
 📄 **RA3 - Documents**
 
