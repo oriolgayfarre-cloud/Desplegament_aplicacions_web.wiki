@@ -5,7 +5,7 @@
 
 
 📄 **RA2 - Documents**
-* 🐧 [Instal·lació servidor web Nginx](Instal·lació servidor web Nginx)
+* 🐧 [Instal·lació servidor web Nginx](Instal·lació-servidor-web-Nginx)
 
 📄 **RA3 - Documents**
 
