@@ -6,6 +6,8 @@
 
 * Ara que ja hi som dins farem ús de **`mkdir -p html`** , amb aquesta comanda crearem el directori html que es on guardarem tots els nostres **HTML, Javascripts i CSS**. 
 
-* Aquí es on crearem el arxiu **docker-compose.yml** amb la comanda **`sudo nano docker-compose.yml`**
+* Aquí es on crearem el arxiu **docker-compose.yml** amb la comanda **`sudo nano docker-compose.yml`** i ho configurarem igual que aquesta imatge
+<img width="351" height="219" alt="image" src="https://github.com/user-attachments/assets/cf70962f-ea69-4b41-b03c-4f1436965968" />
+
 
 
