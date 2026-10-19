@@ -1,4 +1,4 @@
-* **Crear el directori:** Crearem el directori amb **`mkdir -p /opt/portainer`** on guardarem el nostre arxiu yml de docker-compose, 
+* **Crear el directori:** Crearem el directori amb **`mkdir -p /opt/portainer`** on guardarem el nostre arxiu yml de docker-compose
 * **Accedir al directori:** Quan ja haguem creat el directori per accedir-hi haurem d'executar **` cd /opt/portainer`**
 * **Configurar el docker-compose.yml:** Primer de tot, crearem l'arxiu amb l'ús de **`sudo nano docker-compose.yml`** i dins seu el configurarem amb aquests paràmetres
 <img width="684" height="348" alt="image" src="https://github.com/user-attachments/assets/2fa3d1f0-65e2-463e-a62a-010b5b538376" />
