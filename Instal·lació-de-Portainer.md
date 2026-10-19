@@ -1,0 +1,1 @@
+* **Crear el directori:** Crearem el directori amb 'mkdir -p /opt/portainer' on guardarem el nostre arxiu yml de docker-compose, 
