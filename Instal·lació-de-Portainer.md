@@ -6,4 +6,6 @@
 * **Inicialitzar els serveis de docker:** Per tal de iniciar i poder fer us dels serveis de Docker farem un **`docker compose up -d`**, la **`-d`** fa que els contenidors s'executin en segon pla.
 * **Token:** Per generar el nostre token utilitzarem la comanda **`docker logs portainer | grep setup_token`** que farà que s'ens mostri per pantalla el token i així poder iniciar sessió
 
-* **Accedir desde el navegador:** Per accedir a través del navegador substituirem l'URL actual per posar  **`https://192.168.1.50:9443`**, es ha dir, introduir l'**IP del nostre servidor** i el port de **Portainer**
+* **Accedir desde el navegador:** Per accedir a través del navegador substituirem l'URL actual per posar  **`https://192.168.1.50:9443`**, es ha dir, introduir l'**IP del nostre servidor** i el **port de Portainer**
+
+* **Iniciar sessió:**Amb l'user admin, la contrassenya que nosaltres vulguem i el **token** generat anteriorment podrem iniciar sessió a Portainer
