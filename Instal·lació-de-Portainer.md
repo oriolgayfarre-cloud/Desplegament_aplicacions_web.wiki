@@ -10,4 +10,4 @@
 
 * **Iniciar sessió:**Amb l'user admin, la contrasenya que nosaltres vulguem i el **token** generat 
 anteriorment, podrem iniciar sessió a Portainer
-<img width="922" height="867" alt="image" src="https://github.com/user-attachments/assets/18daa596-2308-4ab4-baea-8c8fcd227a0c" />
+<img width="891" height="420" alt="image" src="https://github.com/user-attachments/assets/f2560610-960a-4d7f-81fc-33b72141875b" />
