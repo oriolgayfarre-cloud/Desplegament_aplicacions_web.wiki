@@ -10,4 +10,4 @@
   * `sudo docker network connect xarxa_oriol phpmyadmin`
 
 
-* **Verificar l'estat de les connexions:** ** `sudo docker network inspect xarxa_oriol`**
+* **Verificar l'estat de les connexions:** **`sudo docker network inspect xarxa_oriol`**
