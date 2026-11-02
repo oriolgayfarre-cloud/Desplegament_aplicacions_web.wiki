@@ -4,4 +4,7 @@
 
 * **Arrancar els contenidors:**  **`sudo docker compose up -d`**
 
-* **Conectars els contenedors a la xarxa:**  **`sudo docker network connect xarxa_oriol nginx-web`** **`sudo docker network connect xarxa_oriol mysql-container`**  **`sudo docker network connect xarxa_oriol phpmyadmin`**
+* **Conectar els contenidors a la xarxa:**
+  * `sudo docker network connect xarxa_oriol nginx-web`
+  * `sudo docker network connect xarxa_oriol mysql-container`
+  * `sudo docker network connect xarxa_oriol phpmyadmin`
