@@ -12,3 +12,4 @@
 
 
 * **Verificar l'estat de les connexions:** **`sudo docker network inspect xarxa_oriol`**, aquesta comanda ens mostra per pantalla tots els contenidors que tenim connectats i quina IP interna tenen.
+<img width="1762" height="715" alt="image" src="https://github.com/user-attachments/assets/114f1684-5a01-491a-bc55-385832ce7cb3" />
