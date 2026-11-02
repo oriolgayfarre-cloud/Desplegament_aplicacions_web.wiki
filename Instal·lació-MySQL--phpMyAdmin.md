@@ -8,3 +8,7 @@
   * `sudo docker network connect xarxa_oriol nginx-web`
   * `sudo docker network connect xarxa_oriol mysql-container`
   * `sudo docker network connect xarxa_oriol phpmyadmin`
+
+
+* **Verificar l'estat de les connexions:**
+  * `sudo docker network inspect xarxa_oriol`
