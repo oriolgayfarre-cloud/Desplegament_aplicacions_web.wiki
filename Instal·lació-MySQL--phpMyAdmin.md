@@ -1,6 +1,8 @@
 
 * **Crear xarxa privada:**  **`sudo docker network create xarxa_oriol`** 
-* **Accedim al fitxer docker-compose.yml:**  **`cd /opt/nginx-server`** i  **`sudo nano docker-compose.yml`**
+* **Accedim al fitxer docker-compose.yml:**  **`cd /opt/nginx-server`** i  **`sudo nano docker-compose.yml`** i el modifiquem per afegir el MySQL i phpMyadmin 
+<img width="377" height="565" alt="image" src="https://github.com/user-attachments/assets/a192aa64-207c-4974-9c38-10df9b8d35f4" />
+
 
 * **Arrancar els contenidors:**  **`sudo docker compose up -d`**
 
