@@ -5,6 +5,7 @@
 *  [Instal·lació servidor web Nginx](Instal·lació-servidor-web-Nginx)
 *  [Instal·lació de Portainer](Instal·lació-de-Portainer)
 *  [Instal·lació de MySQL + phpMyAdmin](Instal·lació-MySQL+-phpMyAdmin)
+*  [Instal·lació de PHP](Instal·lació-PHP)
 
 📄 **RA2 - Documents**
 
