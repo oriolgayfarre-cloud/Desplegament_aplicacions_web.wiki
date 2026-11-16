@@ -11,5 +11,9 @@
 * **Aplicar la configuració i recarregar Nginx:** `sudo docker cp default.conf nginx-web:/etc/nginx/conf.d/default.conf`, `sudo docker network connect xarxa_oriol nginx-web` i `sudo docker exec nginx-web nginx -s reload`, posem la nova configuració dins de `nginx-web`, el fiquem a la mateixa xarxa privada que el PHP perquè es vegin i el reiniciem perquè llegeixi el fitxer nou.
 
 
+**Resultat**
+<img width="605" height="720" alt="Captura de pantalla 2026-11-16 163148" src="https://github.com/user-attachments/assets/b305fc4c-24e7-49ce-94fe-765d7ec7bf54" />
+
+
 
 
