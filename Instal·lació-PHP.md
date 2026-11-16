@@ -1,0 +1,1 @@
+* **Arreglar error /env:** **`nano backend/.env`**, el fitxer `.env` del backend té un nom de base de dades incorrecte (`my_database` en lloc d'`app_db`), i també cal canviar el nom de l'usuari (`valen` per `app_user`) i la contrasenya (`cambia_esta_password_app`) perquè coincideixin amb `init.sql`.
