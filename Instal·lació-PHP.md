@@ -6,5 +6,7 @@
 * **Crear l'usuari Oriol amb contrasenya:** `HASH=$(sudo docker exec php-backend php -r "echo password_hash('1234', PASSWORD_DEFAULT);")` i `sudo docker exec -i mysql-container mysql -u root -proot -e "INSERT INTO app_db.usuarios (usuario, email, password_hash) VALUES ('Oriol', 'oriol@example.com', '$HASH');"`, encriptem la contrasenya i afegim el usuari a la taula `usuarios` dins de MySQL
 * **Posar el frontend a Nginx:** `sudo docker cp ./frontend/. nginx-web:/usr/share/nginx/html/` i `sudo docker exec nginx-web chmod -R 755 /usr/share/nginx/html`, copiem l'HTML, el CSS i el JS dins del contenidor `nginx-web` i li donem permisos de lectura perquè sino la web sortirà sense res(en blanc).
 
+* **Configurar Nginx perquè parli amb PHP:** `nano default.conf`, creem el fitxer de configuració perquè Nginx ensenyi la pàgina web però desviï les peticions `/api/*.php` cap al contenidor `php-backend:9000`.
+
 
 
