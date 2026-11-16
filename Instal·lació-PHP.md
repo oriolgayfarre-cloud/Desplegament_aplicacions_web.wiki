@@ -4,6 +4,7 @@
 * **Construir i aixecar el contenidor PHP:** `sudo docker build -t php-backend-app ./backend` i `sudo docker run -d --name php-backend --restart unless-stopped --network xarxa_oriol --env-file ./backend/.env php-backend-app`, fem la imatge amb el `Dockerfile` i engeguem el contenidor dins de `xarxa_oriol` perquè es vegi amb MySQL i Nginx.
 * **Posar la carpeta backend dins del contenidor PHP:** `sudo docker exec php-backend mkdir -p /var/www/html/api`, `sudo docker cp ./backend/. php-backend:/var/www/html/api/` i `sudo docker exec php-backend chmod -R 755 /var/www/html/api`, creem la carpeta `/api` dins del contenidor, hi copiem els fitxers `.php` del backend i hi donem permisos de lectura perquè el motor els pugui executar.
 * **Crear l'usuari Oriol amb contrasenya:** `HASH=$(sudo docker exec php-backend php -r "echo password_hash('1234', PASSWORD_DEFAULT);")` i `sudo docker exec -i mysql-container mysql -u root -proot -e "INSERT INTO app_db.usuarios (usuario, email, password_hash) VALUES ('Oriol', 'oriol@example.com', '$HASH');"`, encriptem la contrasenya i afegim el usuari a la taula `usuarios` dins de MySQL
+* **Posar el frontend a Nginx:** `sudo docker cp ./frontend/. nginx-web:/usr/share/nginx/html/` i `sudo docker exec nginx-web chmod -R 755 /usr/share/nginx/html`, copiem l'HTML, el CSS i el JS dins del contenidor `nginx-web` i li donem permisos de lectura perquè sino la web sortirà sense res(en blanc).
 
 
 
