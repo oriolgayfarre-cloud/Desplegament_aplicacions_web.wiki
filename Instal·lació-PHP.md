@@ -1,4 +1,4 @@
-En aquesta tasca tindreu que aixecar el frontend i backend del codi de prova que se us adjunta, fent servir tots els contenidors vists amb anterioritat. Creeu un usuari amb el vostre nom dins de la taula usuarios i inicieu-hi sessió. Us demano la captura de pantalla del missatge de benvinguda un cop us feu logejat.
+
 
 * **Configurar la connexió del backend i el frontend:** Editem `backend/.env` perquè el host (`mysql-container`), l'usuari (`root`), la contrasenya (`root`) i el nom de la base de dades coincideixin amb el nostre contenidor de MySQL i `init.sql`, i revisem `frontend/js/app.js` perquè apunti al port `8081` del servidor (`http://192.168.180.133:8081`).
 * **Pujar els fitxers amb FileZilla:** Ens connectem per SFTP (`port 22`) a `/opt/nginx-server`, pugem el contingut de `frontend/` dins de `/opt/nginx-server/html` i la carpeta `backend/` sencera dins de `/opt/nginx-server/backend`.
